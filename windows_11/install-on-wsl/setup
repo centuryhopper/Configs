@@ -54,6 +54,15 @@ ln -sf /mnt/c/Users/$WIN_USER/Desktop ~/desktop
 ln -sf /mnt/c/Users/$WIN_USER/Pictures ~/pictures
 ln -sf /mnt/c/Users/$WIN_USER/Videos ~/videos
 
+mkdir -p /mnt/c/Users/$WIN_USER/.config
+
+# turn developer mode on in windows settings or find it via this command:
+cmd.exe /c start ms-settings:developers
+
+# make sure windows developer mode is on before executing the command below
+cmd.exe /c mklink /D '%USERPROFILE%\.config\wezterm' (wslpath -w ~/projects/Configs/windows_11/wezterm)
+
+
 # more tools
 cargo install zoxide bat eza du-dust procs fd-find sd ast-grep yq git-delta doggo bandwhich bottom hyperfine dua-cli watchexec-cli tokei bacon usql litecli gping sshs
 
@@ -94,6 +103,10 @@ wget https://dot.net/v1/dotnet-install.sh -O dotnet-install.sh
 chmod +x ./dotnet-install.sh
 ./dotnet-install.sh
 rm -f ./dotnet-install.sh
+
+# VS Code server doesn't load fish config. Make it visible system-wide:
+sudo ln -s /home/leo_zhang/.dotnet/dotnet /usr/local/bin/dotnet
+echo 'export DOTNET_ROOT=$HOME/.dotnet' >> ~/.profile
 
 # this will error in wsl for the first time
 # ~/.local/share/nvim/mason/bin/roslyn-language-server --stdio --daemon-mode --extensionLogDirectory /tmp/roslyn

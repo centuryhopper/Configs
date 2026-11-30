@@ -40,3 +40,7 @@ end, { desc = "Terminal (cwd)" })
 vim.keymap.set("n", "<leader>fT", function()
   Snacks.terminal(nil, { cwd = LazyVim.root() })
 end, { desc = "Terminal (Root Dir)" })
+
+-- Ctrl+Tab / Ctrl+Shift+Tab to cycle buffer tabs
+map("n", "<C-Tab>", "<cmd>BufferLineCycleNext<cr>", { desc = "Next buffer" })
+map("n", "<C-S-Tab>", "<cmd>BufferLineCyclePrev<cr>", { desc = "Prev buffer" })

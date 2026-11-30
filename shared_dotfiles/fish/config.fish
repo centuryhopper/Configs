@@ -100,11 +100,6 @@ alias cat='bat --style header --style snip --style changes --style header'
 alias py='python3'
 alias cls='clear'
 alias dir='ls'
-alias GITHUB='cd /home/leo_zhang/Documents/GitHub/'
-alias ZOOM='/home/leo_zhang/.conda/envs/web_auto/bin/python /home/leo_zhang/Documents/GitHub/Zoom-Automation-Python/zoom_lecture_automations.py'
-alias web_auto='/home/leo_zhang/.conda/envs/web_auto/bin/python'
-alias NOTES='nvim /home/leo_zhang/Documents/GitHub/my_linux_configs/arch_linux_configs/arch_linux.txt'
-alias JOBS='nvim /home/leo_zhang/Documents/GitHub/my_linux_configs/jobs_apps/applications.txt'
 alias OPEN='xdg-open . &'
 alias list='crontab -l'
 alias edit='crontab -e'
@@ -132,6 +127,8 @@ alias pbclear='xclip -selection clipboard /dev/null'
 
 alias COUNT='ls -1 | wc -l'
 alias SCREEN_OFF="sleep (random 1 5); wlopm --off '*'"
+
+alias code='code --remote wsl+Ubuntu-26.04'
 
 set -x S9 '192.168.1.133:5555'
 set -x S26 '192.168.1.64:5555'

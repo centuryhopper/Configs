@@ -11,3 +11,6 @@ alias open='explorer.exe .'
 #  [Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path", "User") + ";C:\Android\platform-tools", "User")
 alias adb='/mnt/c/Android/platform-tools/adb.exe'
 alias emulator '/mnt/c/Android/emulator/emulator.exe'
+
+#  [Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path", "User") + ";C:\scrcpy", "User")
+alias scrcpy='/mnt/c/scrcpy/scrcpy.exe --force-adb-forward'
