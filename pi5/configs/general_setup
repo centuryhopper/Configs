@@ -50,8 +50,3 @@ git clone git@github.com:centuryhopper/Tools.git ~/projects/
 # case insensitive tab completion
 echo "bind -s 'set completion-ignore-case on'" >>~/.bashrc
 
-# nginx
-
-# dotnet 8
-# wget -O - https://raw.githubusercontent.com/pjgpetecodes/dotnet8pi/main/install.sh | sudo bash
-# sudo reboot

@@ -41,7 +41,7 @@ config.default_domain = "WSL:Ubuntu-26.04" -- matches a WSL distro name from `ws
 
 -- New tab (Ctrl+Shift+T) always opens in ~
 config.keys = {
-	{ key = "v", mods = "CTRL", action = act.PasteFrom("Clipboard") },
+	{ key = "v", mods = "CTRL|SHIFT", action = act.PasteFrom("Clipboard") },
 	{ key = "t", mods = "CTRL|SHIFT", action = act.SpawnCommandInNewTab({ cwd = "~" }) },
 }
 
