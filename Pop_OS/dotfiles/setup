@@ -63,7 +63,7 @@ flatpak install flathub io.github.shiftey.Desktop --user -y
 
 # setup symlink to config files
 ln -sf /home/leo_zhang/projects/Configs/Pop_OS/dotfiles/mpv ~/.config
-ln -sf ~/projects/Configs/Pop_OS/dotfiles/fish/ ~/.config/
+ln -sf ~/projects/Configs/shared_dotfiles/fish/ ~/.config/
 ln -sf ~/projects/Configs/Pop_OS/dotfiles/nvim/ ~/.config/
 ln -sf ~/projects/Configs/Pop_OS/dotfiles/yazi/ ~/.config/
 ln -sf ~/projects/Configs/Pop_OS/dotfiles/kitty/ ~/.config/
